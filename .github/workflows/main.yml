@@ -34,8 +34,9 @@ jobs:
         run: |
           cd "$PROJECT_DIR"
           npm install --legacy-peer-deps
-          npm run build
-          npx cap sync android
+npm install --legacy-peer-deps @capacitor/cli
+npm run build
+npx cap sync android
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
